@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pandas
+scikit-learn
+xgboost
+joblib
+langchain
+langchain-community
+langchain-groq
+langchain-text-splitters
+pypdf
+faiss-cpu
+sentence-transformers
+python-dotenv
